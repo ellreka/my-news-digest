@@ -20,5 +20,10 @@
   },
   "devDependencies": {
     "wrangler": "^4.161.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "miniflare>ws": "8.23.1"
+    }
   }
 }
